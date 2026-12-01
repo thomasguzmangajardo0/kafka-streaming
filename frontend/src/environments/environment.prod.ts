@@ -9,8 +9,8 @@ export const environment = {
     authority: 'https://cognito-idp.us-east-1.amazonaws.com/us-east-1_CCiOJPsum',
     clientId: '306s07jon6r3gn1ll3db65emi4',
     scope: 'openid email profile',
-    redirectUrl: 'https://<DISTRIBUCION>.cloudfront.net',
-    postLogoutRedirectUri: 'https://<DISTRIBUCION>.cloudfront.net',
+    redirectUrl: 'https://h6w6fdb9f5.execute-api.us-east-1.amazonaws.com',
+    postLogoutRedirectUri: 'https://h6w6fdb9f5.execute-api.us-east-1.amazonaws.com',
     cognitoDomain: 'https://us-east-1cciojpsum.auth.us-east-1.amazoncognito.com',
   },
 };
